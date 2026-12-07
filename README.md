@@ -25,7 +25,7 @@ Tableau de bord **en une seule page HTML** affichant la météo en temps réel (
 ## Utilisation
 
 1. Cloner ou télécharger le dépôt.
-2. Ouvrir `webcam-dashboard-optimized.html` dans un navigateur récent (double‑clic suffit).
+2. Ouvrir `dashboard.html` dans un navigateur récent (double‑clic suffit).
 
 Une connexion Internet est nécessaire pour l'API météo, les webcams et les icônes. Hors ligne, la dernière météo connue reste affichée.
 

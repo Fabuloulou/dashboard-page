@@ -1,6 +1,6 @@
 # Audit et améliorations — Dashboard Webcams & Météo
 
-> Fichier concerné : `webcam-dashboard-optimized.html`
+> Fichier concerné : `dashboard.html`
 > Date de l'audit : 13/11/2026
 > Contrainte : la page doit rester utilisable **sans serveur web** (ouverture directe en `file://`).
 
